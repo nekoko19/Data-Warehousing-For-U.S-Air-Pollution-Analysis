@@ -22,9 +22,9 @@ STATES = {
     "Florida": "12",
 }
 YEARS = [2023, 2024]
-GCS_BUCKET = "democloud12"
-API_EMAIL = "tdatnguyen2910@gmail.com"
-API_KEY = "khakimallard31"
+GCS_BUCKET = ""
+API_EMAIL = ""
+API_KEY = ""
 
 default_args = {
     "owner": "airflow",
